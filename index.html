@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Generador de Certificados</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="form-panel">
+      <div class="brand">
+        <span class="brand-tag">Generador de Certificados</span>
+        <p class="brand-description">Cree diplomas elegantes en tiempo real y descargue impresiones profesionales.</p>
+      </div>
+
+      <form id="datos-form" novalidate>
+        <div class="field-group">
+          <label for="nombre">Nombre completo</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Ingrese el nombre" required />
+          <span class="error-message" id="error-nombre">Este campo es obligatorio.</span>
+        </div>
+
+        <div class="field-group">
+          <label for="curso">Curso o programa</label>
+          <input type="text" id="curso" name="curso" placeholder="Ingrese el curso" required />
+          <span class="error-message" id="error-curso">Este campo es obligatorio.</span>
+        </div>
+
+        <div class="field-group">
+          <label for="fecha">Fecha de emisión</label>
+          <input type="date" id="fecha" name="fecha" required />
+          <span class="error-message" id="error-fecha">Este campo es obligatorio.</span>
+        </div>
+
+        <button type="button" id="imprimir-btn">Imprimir Certificado</button>
+      </form>
+    </section>
+
+    <section class="preview-panel">
+      <article id="certificado" class="certificado-card" aria-label="Certificado preview">
+        <div class="certificate-header">
+          <p class="small-label">Certificado de finalización</p>
+          <h1>Certificado</h1>
+        </div>
+
+        <div class="certificate-body">
+          <p class="certificate-line">Se otorga a</p>
+          <p class="certificate-name" id="certificado-nombre">[Nombre del participante]</p>
+
+          <p class="certificate-line">por haber completado</p>
+          <p class="certificate-course" id="certificado-curso">[Nombre del curso]</p>
+
+          <p class="certificate-line">en fecha</p>
+          <p class="certificate-date" id="certificado-fecha">[Fecha de emisión]</p>
+        </div>
+
+        <div class="certificate-footer">
+          <p>Generado profesionalmente por Generador de Certificados</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
